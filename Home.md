@@ -4,6 +4,8 @@ Please feel free to modify existing content, or to add new pages of your own!
 
 ## Instructions, Tips and Tricks
 
+* [[Accessing Devices (e.g. I2C) from Inside the Container]]
+
 _Link created pages here!_
 
 ## The Small Print

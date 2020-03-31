@@ -118,7 +118,7 @@ Then, following [these instructions](https://docs.docker.com/install/linux/docke
 > Although believed correct at the time of writing, the below steps are given in somewhat telegraphic style, and the required procedure may also change somewhat over time. Always treat the official Docker instructions (just linked) as your primary reference, if in doubt.
 
 ```console
-pi@debian-buster-64:~ $ sudo sudo apt-get -y remove docker docker-engine docker.io containerd runc
+pi@debian-buster-64:~ $ sudo apt-get -y remove docker docker-engine docker.io containerd runc
 ```
 
 This will remove any prior copy of Docker from the `systemd-nspawn` container, as it is better to start fresh. It's fine if the above reports that only some, or none, of the cited packages is/are already installed.

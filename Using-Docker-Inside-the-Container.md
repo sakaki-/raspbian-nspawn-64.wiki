@@ -164,7 +164,7 @@ pi@debian-buster-64:~ $ sudo apt-get update
 Now you can actually install Docker! Issue:
 
 ```console
-pi@debian-buster-64:~ $ sudo apt-get install docker-ce docker-ce-cli containerd.io
+pi@debian-buster-64:~ $ sudo apt-get install -y docker-ce docker-ce-cli containerd.io
 ```
 
 ## Testing

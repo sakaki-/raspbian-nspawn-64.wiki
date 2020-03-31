@@ -183,7 +183,7 @@ and with luck, you should see terminal output similar to that shown below:
 
 If so, then congratulations! You now have Docker running inside your 64-bit Buster `systemd-nspawn` container.
 
-You can find some useful `aarch64` Docker container images [here](https://hub.docker.com/search?q=aarch64&type=image).
+You can find some useful `aarch64` Docker container images [here](https://hub.docker.com/search?q=&type=image&architecture=arm64).
 
 For example, download and start an ubuntu (CLI) image:
 

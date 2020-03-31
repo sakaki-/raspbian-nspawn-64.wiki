@@ -127,7 +127,7 @@ Next, issue:
 
 ```console
 pi@debian-buster-64:~ $ sudo apt-get update
-pi@debian-buster-64:~ $ sudo apt-get install \
+pi@debian-buster-64:~ $ sudo apt-get install -y \
     apt-transport-https \
     ca-certificates \
     curl \

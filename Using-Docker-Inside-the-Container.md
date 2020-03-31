@@ -1,4 +1,4 @@
-Easily enable use of the popular container packaging system Docker, from within your `systemd-nspawn` container!
+Run 64-bit Docker images within your `systemd-nspawn` container!
 
 ## Introduction
 

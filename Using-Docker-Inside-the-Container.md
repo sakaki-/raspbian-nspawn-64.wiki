@@ -191,7 +191,7 @@ For example, download and start an ubuntu (CLI) image:
 pi@debian-buster-64:~ $ sudo docker run -it ubuntu
 ```
 
-I execute the following command in oder for pi user account to access the docker command without `sudo`:
+I execute the following command in order for pi user account to access the docker command without `sudo`:
 
 ```console
 sudo usermod -aG docker pi

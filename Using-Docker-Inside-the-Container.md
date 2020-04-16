@@ -191,12 +191,6 @@ For example, download and start an ubuntu (CLI) image:
 pi@debian-buster-64:~ $ sudo docker run -it ubuntu
 ```
 
-I execute the following command in order for pi user account to access the docker command without `sudo`:
-
-```console
-sudo usermod -aG docker pi
-```
-
 Have fun ^-^
 
 ## Hints and Tips
@@ -204,6 +198,12 @@ Have fun ^-^
 Although it _is_ possible to install and run GUI-based applications using Docker, setting up the 'wiring' to display these cleanly in the guest desktop is slightly more involved, and out of scope for these brief notes.
 
 The approach covered in this article does, however, work well for installing e.g. server nodes and the like, as the host network interfaces are (by default) available within the 64-bit container, and the container is started automatically at system boot. For further details on starting your Docker containers _themselves_ automatically, please see e.g. [these notes](https://docs.docker.com/config/containers/start-containers-automatically/).
+
+Tip: to allow the `pi` user account to access the docker command without `sudo`, execute the following inside the container:
+
+```console
+pi@debian-buster-64:~ $ sudo usermod -aG docker pi
+```
 
 ## Acknowledgements
 
